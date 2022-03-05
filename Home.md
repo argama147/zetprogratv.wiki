@@ -1,6 +1,6 @@
 # 資料
 
-[【Qtアプリ開発実況】【第6回】GitHubにソースコードを登録しよう Issueとプルリクの活用](https://www.youtube.com/watch?v=pio4SCT3HLY)
+* [【Qtアプリ開発実況】【第6回】GitHubにソースコードを登録しよう Issueとプルリクの活用](https://www.youtube.com/watch?v=pio4SCT3HLY)
 
 で扱ったGitHubの説明資料です。
 
