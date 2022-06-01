@@ -5,3 +5,6 @@
 で扱ったGitHubの説明資料です。
 
 [GitHubの使い方.pptx](https://github.com/argama147/zetprogratv/files/8189545/GitHub.pptx)
+
+## クラス図
+https://github.com/argama147/zetprogratv/blob/main/Qt/EARC/doc/AttendanceAccessor.md
